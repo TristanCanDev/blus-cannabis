@@ -4,6 +4,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 import com.bouchard.cannabis.block.ModBlocks;
+import com.bouchard.cannabis.effect.ModEffects;
 import com.bouchard.cannabis.item.ModItems;
 
 import net.fabricmc.api.ModInitializer;
@@ -40,6 +41,9 @@ public class BluSCannabis implements ModInitializer {
 
 		ModBlocks.initialize();
 		LOGGER.info("[cannabis] Initialized Cannabis Blocks");
+
+		ModEffects.initialize();
+		LOGGER.info("[cannabis] Initialized Cannabis Effects");
 
 		// Modify the short grass and tall grass loot tables to include cannabis seed drops (They drop at a probability of 0.001)
 		// LootTableEvents.MODIFY.register((lootTable, builder, source, provider) -> {

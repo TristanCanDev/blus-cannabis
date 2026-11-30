@@ -1,6 +1,7 @@
 {
     "item.cannabis.cannabis_bud": "Cannabis Bud",
     "item.cannabis.cannabis_joint": "Cannabis Joint",
-    "item.cannabis.cannabis_seeds": "Cannabis Seeds"
+    "item.cannabis.cannabis_seeds": "Cannabis Seeds",
+    "effect.cannabis.stoner": "Stoner"
 
 }
